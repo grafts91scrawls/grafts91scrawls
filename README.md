@@ -22,3 +22,11 @@ Here are some ideas to get you started:
 - Clean and readable code
 
 *Logged on 2026-12-26 (round 1).*
+
+## This week's focus
+
+- Write small well-structured scripts
+- Improve README documentation
+- Read a new open-source project
+
+*Logged on 2026-12-27 (round 2).*
