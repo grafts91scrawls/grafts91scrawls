@@ -30,3 +30,11 @@ Here are some ideas to get you started:
 - Read a new open-source project
 
 *Logged on 2026-12-27 (round 2).*
+
+## Notes to self
+
+- Prefer simple solutions
+- Commit small changes often
+- Document experiments
+
+*Logged on 2026-12-28 (round 3).*
