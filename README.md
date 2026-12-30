@@ -38,3 +38,11 @@ Here are some ideas to get you started:
 - Document experiments
 
 *Logged on 2026-12-28 (round 3).*
+
+## Reading list
+
+- Git internals
+- HTTP and REST patterns
+- Python packaging
+
+*Logged on 2026-12-30 (round 4).*
