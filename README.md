@@ -46,3 +46,11 @@ Here are some ideas to get you started:
 - Python packaging
 
 *Logged on 2026-12-30 (round 4).*
+
+## Side project ideas
+
+- CLI habit tracker
+- Markdown note indexer
+- Small JSON formatter
+
+*Logged on 2026-12-31 (round 5).*
